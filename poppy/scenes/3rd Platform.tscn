@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://ch7iw2ruh7ixu"]
+
+[ext_resource type="Texture2D" uid="uid://bsay5umjt14wq" path="res://assets/Pixel Adventure Sprites/Terrain/Terrain (16x16).png" id="1_3plsr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_motb6"]
+size = Vector2(48, 5)
+
+[node name="AnimatableBody2D" type="AnimatableBody2D" unique_id=958729445]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1762082280]
+
+[node name="Terrain(16x16)" type="Sprite2D" parent="." unique_id=473021568]
+position = Vector2(1, 0)
+texture = ExtResource("1_3plsr")
+region_enabled = true
+region_rect = Rect2(271.06378, 31.014963, 49.652344, 6.995592)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=16037747]
+position = Vector2(1, -0.5)
+shape = SubResource("RectangleShape2D_motb6")
+one_way_collision = true
